@@ -233,7 +233,7 @@ def build_headline_svg(payload: dict) -> str:
         lines.append(f'  <circle cx="{x_center + 8}" cy="{ly:.1f}" r="4.3" fill="#264A73" stroke="#FAF8F5" stroke-width="1.2"/>')
 
     lines.append(f'  <text x="{xs1[1] + 10}" y="{y1(news[1]["pangram_mix_hum_pct"]) - 6:.1f}" class="ann" fill="#6E1423">Multi-News: {_fmt_pct(news[1]["pangram_mix_hum_pct"])} at k=1</text>')
-    lines.append(f'  <text x="{xs1[3] - 4}" y="{y1(lex[3]["pangram_mix_hum_pct"]) - 12:.1f}" text-anchor="end" class="ann" fill="#264A73">Multi-LexSum: {_fmt_pct(lex[3]["pangram_mix_hum_pct"])} at k=4-6</text>')
+    lines.append(f'  <text x="{xs1[2] + 4}" y="{y1(lex[2]["pangram_mix_hum_pct"]) + 42:.1f}" text-anchor="middle" class="ann" fill="#264A73">Multi-LexSum: {_fmt_pct(lex[3]["pangram_mix_hum_pct"])} at k=4-6</text>')
 
     # Panel B grid + ticks
     for av in (0.2, 0.4, 0.6, 0.8, 1.0):
