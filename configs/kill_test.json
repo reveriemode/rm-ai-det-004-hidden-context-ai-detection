@@ -1,0 +1,53 @@
+{
+  "report_id": "RM-AI-DET-004",
+  "stage": "feasibility_pre_study",
+  "pre_specified_status": "cryptographically_frozen_sha256_prior_to_scoring",
+  "disjoint_from_main_study": true,
+  "retired_after_unlock": true,
+  "total_commercial_texts": 160,
+  "breakdown": {
+    "arm_d_texts": 108,
+    "arm_d_clusters": 36,
+    "arm_d_domains": {
+      "multi_lexsum": 18,
+      "multi_news": 18
+    },
+    "arm_z_texts": 48,
+    "arm_z_pairs": 24,
+    "determinism_repeat_calls": 4
+  },
+  "prose_hygiene": {
+    "min_words_whitespace": 330,
+    "max_words_whitespace": 395,
+    "max_billing_words": 398,
+    "exact_pangram_credits_per_text": 4,
+    "max_packet_tokens": 6000,
+    "packet_tokenizer": "Qwen/Qwen3-4B-Instruct-2507"
+  },
+  "detectors": {
+    "commercial": {
+      "pangram_model": "pangram-4.2",
+      "sapling_version": "20261210",
+      "sapling_zero_retention": true
+    },
+    "open_zero_shot": {
+      "observer": "Qwen/Qwen2.5-1.5B-Instruct",
+      "performer": "Qwen/Qwen3-4B-Instruct-2507",
+      "canonical_fastdetect": "EleutherAI/gpt-neo-2.7B"
+    },
+    "open_supervised": [
+      "ml-resources/editlens_roberta-large",
+      "GeorgeDrayson/modernbert-ai-detection-raid-mage"
+    ]
+  },
+  "sc_detect": {
+    "entropy_floor_tau_h_nats": 0.25,
+    "variance_floor_sigma_min_sq": 0.05,
+    "target_fpr_alpha": 0.05,
+    "oof_folds": 5
+  },
+  "locked_input_sha256": {
+    "step1_160_texts.jsonl": "27f70f6d27dc2541e08a96ee2141533443c60c8deb3cf10ab814976ebc000ca1"
+  },
+  "split_gate_verdict": "OUTCOME_1_FULL_COMMERCIAL_UNLOCK"
+}

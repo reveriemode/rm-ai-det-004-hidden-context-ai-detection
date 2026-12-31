@@ -1,0 +1,229 @@
+{
+  "tex_file": "paper/main.tex",
+  "paragraphs_scanned": 27,
+  "threshold": 0.25,
+  "editlens_mean": 0.0847,
+  "editlens_max": 0.2496,
+  "modernbert_mean": 0.0213,
+  "modernbert_max": 0.0575,
+  "flagged_count": 0,
+  "flagged_paragraphs": [],
+  "all_paragraphs": [
+    {
+      "idx": 1,
+      "region": "main_body",
+      "words": 166,
+      "preview": "We ask what happens to AI text detectors when server-stripped thinking traces or human source documents sit in...",
+      "editlens_score": 0.2226,
+      "modernbert_p_ai": 0.0143
+    },
+    {
+      "idx": 2,
+      "region": "main_body",
+      "words": 79,
+      "preview": "Standard AI-text benchmarks such as RAID prompt a chat model with a brief instruction and score the reply on i...",
+      "editlens_score": 0.0521,
+      "modernbert_p_ai": 0.0145
+    },
+    {
+      "idx": 3,
+      "region": "main_body",
+      "words": 124,
+      "preview": "Detector families react to hidden context in very different ways. Under the probability chain rule, only raw u...",
+      "editlens_score": 0.0476,
+      "modernbert_p_ai": 0.0178
+    },
+    {
+      "idx": 4,
+      "region": "main_body",
+      "words": 103,
+      "preview": "We evaluate 4,940 AI-generated passages (4,878 from four Anthropic Claude models and OpenAI gpt-6-luna via zer...",
+      "editlens_score": 0.2496,
+      "modernbert_p_ai": 0.0157
+    },
+    {
+      "idx": 5,
+      "region": "main_body",
+      "words": 124,
+      "preview": "Commercial invariance to hidden thinking: Across 1,045 commercial reasoning essays (commercial extended mean 3...",
+      "editlens_score": 0.0463,
+      "modernbert_p_ai": 0.0188
+    },
+    {
+      "idx": 6,
+      "region": "main_body",
+      "words": 156,
+      "preview": "Commercial resilience versus three-way AI-to-Mixed shifts on grounded summaries: On 600 length-trimmed pre-202...",
+      "editlens_score": 0.04,
+      "modernbert_p_ai": 0.0244
+    },
+    {
+      "idx": 7,
+      "region": "main_body",
+      "words": 119,
+      "preview": "Distinct commercial and open mechanisms: Within-cluster fixed-effects (FE) regressions show that documentary p...",
+      "editlens_score": 0.0702,
+      "modernbert_p_ai": 0.025
+    },
+    {
+      "idx": 8,
+      "region": "main_body",
+      "words": 149,
+      "preview": "Full-packet source recovery, baseline tradeoffs, and packet-mismatch limits: When conditioned on the full inpu...",
+      "editlens_score": 0.0364,
+      "modernbert_p_ai": 0.0218
+    },
+    {
+      "idx": 9,
+      "region": "main_body",
+      "words": 128,
+      "preview": "Training distribution versus inference context. Earlier detector audits tested paraphrasing, humanizers, and n...",
+      "editlens_score": 0.0862,
+      "modernbert_p_ai": 0.0174
+    },
+    {
+      "idx": 10,
+      "region": "main_body",
+      "words": 111,
+      "preview": "Reasoning traces and source-grounded synthesis. Recent classifiers place chain-of-thought inside the detector ...",
+      "editlens_score": 0.2235,
+      "modernbert_p_ai": 0.0168
+    },
+    {
+      "idx": 11,
+      "region": "main_body",
+      "words": 71,
+      "preview": "Appendix gives the exact identities. For passage under frozen language model , per-token LCG is in nats/token....",
+      "editlens_score": 0.0186,
+      "modernbert_p_ai": 0.0162
+    },
+    {
+      "idx": 12,
+      "region": "main_body",
+      "words": 95,
+      "preview": "Internal thinking sharpens next-token distributions in the model's post-trained voice , whereas unseen source ...",
+      "editlens_score": 0.1085,
+      "modernbert_p_ai": 0.0203
+    },
+    {
+      "idx": 13,
+      "region": "main_body",
+      "words": 158,
+      "preview": "Placing the bounded cited packet into both models' prefix before scoring defines SC-FastDetect and SC-Binocula...",
+      "editlens_score": 0.0754,
+      "modernbert_p_ai": 0.0206
+    },
+    {
+      "idx": 14,
+      "region": "main_body",
+      "words": 251,
+      "preview": "All human summaries and source packets come from three pre-2022 public benchmarks: Multi-LexSum (v20220616 lon...",
+      "editlens_score": 0.0563,
+      "modernbert_p_ai": 0.0202
+    },
+    {
+      "idx": 15,
+      "region": "main_body",
+      "words": 150,
+      "preview": "Because one 5,575-token local 4B CPU prefill and decode took 125.4 s on our 16-vCPU host and pre-2022 benchmar...",
+      "editlens_score": 0.1084,
+      "modernbert_p_ai": 0.0188
+    },
+    {
+      "idx": 16,
+      "region": "main_body",
+      "words": 143,
+      "preview": "API thinking-token telemetry. On gpt-6-luna, model\\_reasoning\\_effort \"none\", low, and medium logged 0.0 think...",
+      "editlens_score": 0.0754,
+      "modernbert_p_ai": 0.0184
+    },
+    {
+      "idx": 17,
+      "region": "main_body",
+      "words": 169,
+      "preview": "After a retired 160-passage feasibility pre-study on disjoint data (Appendix ), we scored 4,424 commercial row...",
+      "editlens_score": 0.0795,
+      "modernbert_p_ai": 0.0178
+    },
+    {
+      "idx": 18,
+      "region": "main_body",
+      "words": 65,
+      "preview": "Table and Figure order all five thinking tiers by open-panel mean API-reported thinking tokens (commercial Med...",
+      "editlens_score": 0.0371,
+      "modernbert_p_ai": 0.0575
+    },
+    {
+      "idx": 19,
+      "region": "main_body",
+      "words": 142,
+      "preview": "Exact binomial bounds separate sample-size resolution from real shifts. On our pre-specified 300-pair High ver...",
+      "editlens_score": 0.0646,
+      "modernbert_p_ai": 0.0218
+    },
+    {
+      "idx": 20,
+      "region": "main_body",
+      "words": 125,
+      "preview": "Because Arm Z lacks paired human essays (cross-genre comparison against Arm-D human summaries depresses Modern...",
+      "editlens_score": 0.0181,
+      "modernbert_p_ai": 0.0228
+    },
+    {
+      "idx": 21,
+      "region": "main_body",
+      "words": 255,
+      "preview": "Three Pangram 4.2 readouts and opposite legal versus news curves. On cold prompts ( ), Pangram 4.2 predicts AI...",
+      "editlens_score": 0.0195,
+      "modernbert_p_ai": 0.0242
+    },
+    {
+      "idx": 22,
+      "region": "main_body",
+      "words": 253,
+      "preview": "Documentary phrase overlap versus factual token surprise. Without overlap controls, within-cluster condition-o...",
+      "editlens_score": 0.0262,
+      "modernbert_p_ai": 0.0213
+    },
+    {
+      "idx": 23,
+      "region": "main_body",
+      "words": 142,
+      "preview": "Table evaluates full-packet ( ) source verification, where SC-Detect holds the exact 6,000-token packet fed to...",
+      "editlens_score": 0.0251,
+      "modernbert_p_ai": 0.0199
+    },
+    {
+      "idx": 24,
+      "region": "main_body",
+      "words": 238,
+      "preview": "SC-Binoculars lifts commercial AUROC to 0.9707 (95% CI ; 0.9785 across all 749 three-domain pairs), catching 5...",
+      "editlens_score": 0.075,
+      "modernbert_p_ai": 0.026
+    },
+    {
+      "idx": 25,
+      "region": "main_body",
+      "words": 236,
+      "preview": "Subset/superset packet mismatch, like-for-like cold cutoffs, and LODO transfer. Recovery requires alignment be...",
+      "editlens_score": 0.0658,
+      "modernbert_p_ai": 0.0215
+    },
+    {
+      "idx": 26,
+      "region": "main_body",
+      "words": 202,
+      "preview": "Operational takeaways and reproducibility hygiene. Hidden context splits sharply by workflow and detector clas...",
+      "editlens_score": 0.1773,
+      "modernbert_p_ai": 0.0205
+    },
+    {
+      "idx": 27,
+      "region": "main_body",
+      "words": 203,
+      "preview": "Six boundaries qualify our findings. First, pre-2022 public human summaries prevent LLM contamination yet may ...",
+      "editlens_score": 0.1818,
+      "modernbert_p_ai": 0.0196
+    }
+  ]
+}

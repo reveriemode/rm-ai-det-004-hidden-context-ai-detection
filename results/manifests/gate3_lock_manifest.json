@@ -1,0 +1,109 @@
+{
+  "gate": "Gate 3 ($0.00 Cash): Full Generation, Memorization Audit, Offline Dry-Run, and SHA-256 Lock",
+  "locked_utc": "2026-12-30T17:25:49Z",
+  "elapsed_seconds": 4.97,
+  "cash_usd_spent": 0.0,
+  "commercial_api_calls_made": 0,
+  "sandbox_directory": "/tmp/paper004_main_sandbox",
+  "generator_mapping_cpu_host": {
+    "claude_opus_5_6": {
+      "cli": "claude",
+      "realized_model": "claude-opus-5-6",
+      "family_tier": "anthropic_opus_5_6"
+    },
+    "codex_gpt_6_luna": {
+      "cli": "codex",
+      "realized_model": "gpt-6-luna",
+      "family_tier": "openai_gpt_6_luna"
+    },
+    "qwen3_14b": {
+      "cli": "claude",
+      "realized_model": "claude-sonnet-5-6",
+      "family_tier": "anthropic_sonnet_5_6_mapped_from_qwen3_14b_cpu_host"
+    },
+    "qwen3_8b": {
+      "cli": "claude",
+      "realized_model": "claude-sonnet-5-5",
+      "family_tier": "anthropic_sonnet_5_5_mapped_from_qwen3_8b_cpu_host"
+    },
+    "gpt_oss_20b": {
+      "cli": "claude",
+      "realized_model": "claude-haiku-5-5",
+      "family_tier": "anthropic_haiku_5_5_mapped_from_gpt_oss_20b_cpu_host"
+    }
+  },
+  "whitebox_qwen3_4b_slice": {},
+  "commercial_queue_count": 4424,
+  "moved_to_local_for_sapling_53usd_cap_count": 260,
+  "commercial_dropped_slots_count": 1,
+  "commercial_dropped_slot_ids": [
+    "MAIN__G2_NEWS_009_train_r01932__agentic3_k46__codex_gpt_6_luna"
+  ],
+  "local_supplement_count": 1304,
+  "local_dropped_slots_count": 1,
+  "local_dropped_slot_ids": [
+    "LOCAL__G2_MXS_039_1907-01862__grounded_k6__codex_gpt_6_luna"
+  ],
+  "realized_generator_counts_commercial": {
+    "fixed_sentinel_v1": 100,
+    "allenai/multi_lexsum@v20220616": 300,
+    "claude-sonnet-5-5": 758,
+    "claude-sonnet-5-6": 758,
+    "claude-haiku-5-5": 753,
+    "claude-opus-5-6": 728,
+    "gpt-6-luna": 727,
+    "alexfabbri/multi_news@acl2019": 300
+  },
+  "yh_memorization_audit": {
+    "arm_d_ai_checked": 3498,
+    "yh_memorization_leaks": 0,
+    "max_yh_novel_5gram_overlap": 0.05,
+    "max_yh_rouge_l_f1": 0.370667
+  },
+  "commercial_offline_dryrun": {
+    "mode": "DRY_RUN_OFFLINE_ZERO_NETWORK",
+    "audited_utc": "2026-12-30T17:25:49Z",
+    "network_calls_made": 0,
+    "usd_spent": 0.0,
+    "texts_total": 4424,
+    "real_locked_texts": 4424,
+    "placeholder_slots_pending_full_step1_gen": 0,
+    "breakdown_texts_by_slice": {
+      "sentinel": 100,
+      "arm_d": 3279,
+      "arm_z": 1045
+    },
+    "breakdown_pangram_credits_by_slice": {
+      "sentinel": 400,
+      "arm_d": 13116,
+      "arm_z": 4180
+    },
+    "prose_lint_passed": 4424,
+    "prose_lint_failures": [],
+    "non_4credit_texts": [],
+    "words_ws_total": 1596359,
+    "words_ws_min": 330,
+    "words_ws_max": 395,
+    "billing_words_total": 1616489,
+    "billing_words_max": 398,
+    "chars_total": 10506616,
+    "planned_pangram_credits": 17696,
+    "max_credits_cap": 18740,
+    "exact_640_credit_cap_verified": false,
+    "within_pangram_credit_cap": true,
+    "planned_pangram_grant_usd_equiv": 884.8,
+    "sapling_pinned_version": "20261210",
+    "sapling_zero_retention": true,
+    "planned_sapling_usd": 52.5331,
+    "max_sapling_usd_cap": 53.0,
+    "within_sapling_usd_cap": true,
+    "live_go_permitted_now": false
+  },
+  "sha256_manifests": {
+    "gate3_main_commercial_texts.jsonl": "161dd44db97ab28579d7b47e35e24cedbcc0bdcc51c783da0f94c130f114d216",
+    "gate3_local_supplement_texts.jsonl": "864907b92ca8eac8465fe132e83042ae3cf375d31ea5cbd6a8d2830b65fc045e",
+    "gate3_traces_z.jsonl": "4b576b3c9dd6bdb52e6b2524746a279692eb9c64e1a70a122ad8a63b5fe771f9",
+    "gate3_whitebox_qwen3_4b_texts.jsonl": "0a96679b9993e0d6b3e8745fe406c44242348d4e888866fb83e1fe0fd084e1d6",
+    "gate3_whitebox_traces_z.jsonl": "7af7f52ec96d80a8247c881fe5ee31acc7d3986840d14ed6dc8a0565398d3988"
+  }
+}

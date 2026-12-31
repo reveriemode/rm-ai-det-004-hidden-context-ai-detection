@@ -1,0 +1,40 @@
+{
+  "status": "PARITY_VERIFIED_OK",
+  "gpu_name": "Tesla T4",
+  "total_vram_gb": 14.56,
+  "models_resident_vram_gb": 10.43,
+  "n_parity_rows": 20,
+  "parity_elapsed_sec": 89.82,
+  "metrics": {
+    "mean_ll": {
+      "pearson_r": 0.9999915,
+      "mae": 0.001486,
+      "max_abs_err": 0.00419
+    },
+    "neg_logrank": {
+      "pearson_r": 0.9998625,
+      "mae": 0.008712,
+      "max_abs_err": 0.019796
+    },
+    "fastdetect_cross_floor": {
+      "pearson_r": 0.9996901,
+      "mae": 0.030801,
+      "max_abs_err": 0.081908
+    },
+    "fastdetect_self_floor": {
+      "pearson_r": 0.9992805,
+      "mae": 0.066517,
+      "max_abs_err": 0.26665
+    },
+    "binoculars_score": {
+      "pearson_r": 0.999818,
+      "mae": 0.00164,
+      "max_abs_err": 0.003848
+    },
+    "binoculars_floor_score": {
+      "pearson_r": 0.999373,
+      "mae": 0.002336,
+      "max_abs_err": 0.009235
+    }
+  }
+}

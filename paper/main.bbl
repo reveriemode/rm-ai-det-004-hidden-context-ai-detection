@@ -1,0 +1,286 @@
+\begin{thebibliography}{37}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Agarwal et~al.(2025)Agarwal, Ahmad, Ai, Altman, Applebaum, Arbus,
+  et~al.]{openai2025gptoss}
+Sandhini Agarwal, Lama Ahmad, Jason Ai, Sam Altman, Andy Applebaum, Edwin
+  Arbus, et~al.
+\newblock {gpt-oss-120b} \& {gpt-oss-20b} model card, 2025.
+\newblock arXiv:2508.10925.
+
+\bibitem[Alshammari and Rao(2025)]{alshammari2025deepseek}
+Hulayyil Alshammari and Praveen Rao.
+\newblock Evaluating the performance of {AI} text detectors, few-shot and
+  chain-of-thought prompting using {DeepSeek} generated text, 2025.
+\newblock arXiv:2507.17944.
+
+\bibitem[Bao et~al.(2024)Bao, Zhao, Teng, Yang, and Zhang]{bao2024fast}
+Guangsheng Bao, Yanbin Zhao, Zhiyang Teng, Linyi Yang, and Yue Zhang.
+\newblock Fast-{D}etect{GPT}: Efficient zero-shot detection of
+  machine-generated text via conditional probability curvature.
+\newblock In \emph{International Conference on Learning Representations}, 2024.
+
+\bibitem[Bao et~al.(2026)Bao, Ren, You, Fang, Wang, and Cao]{bao2026echoprompt}
+Hongrui Bao, Yubing Ren, Jinhan You, Fang Fang, Shi Wang, and Yanan Cao.
+\newblock Once a response, always a response: Detecting {LLM}-generated text
+  via latent prompt restoration, 2026.
+\newblock arXiv:2608.05741.
+
+\bibitem[Bevendorff et~al.(2026)Bevendorff, Fr{\"o}be, Greiner-Petter, Jakoby,
+  Mayerl, Nakov, Plutz, Potthast, Stein, Ta, Wang, and
+  Zangerle]{bevendorff2026pan}
+Janek Bevendorff, Maik Fr{\"o}be, Andr{\'e} Greiner-Petter, Andreas Jakoby,
+  Maximilian Mayerl, Preslav Nakov, Henry Plutz, Martin Potthast, Benno Stein,
+  Minh~Ngoc Ta, Yuxia Wang, and Eva Zangerle.
+\newblock Overview of {PAN} 2026: {Voight-Kampff} generative {AI} detection,
+  text watermarking, multi-author writing style analysis, generative plagiarism
+  detection, and reasoning trajectory detection, 2026.
+\newblock arXiv:2602.09147.
+
+\bibitem[Cai et~al.(2026)Cai, Feng, Luo, Zheng, Gao, Rong, Li, and
+  Zhang]{cai2026scidet}
+Zhixin Cai, Zhangchi Feng, Yangyifei Luo, Yaowei Zheng, Shiqi Gao, Wenge Rong,
+  Jianxin Li, and Richong Zhang.
+\newblock {SciDet-Bench}: Benchmarking {AI}-generated text detection in
+  academic writing, 2026.
+\newblock arXiv:2612.35160.
+
+\bibitem[Chakraborty et~al.(2024)Chakraborty, Bedi, Zhu, An, Manocha, and
+  Huang]{chakraborty2024possibilities}
+Souradip Chakraborty, Amrit~Singh Bedi, Sicheng Zhu, Bang An, Dinesh Manocha,
+  and Furong Huang.
+\newblock Position: On the possibilities of {AI}-generated text detection.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning}, volume 235 of \emph{Proceedings of Machine Learning Research},
+  pages 6093--6115. PMLR, 2024.
+
+\bibitem[Creo and Ranganath(2026)]{creo2026tell}
+Aldan Creo and Suraj Ranganath.
+\newblock Show, don't {TELL}: Explainable {AI}-generated text detection, 2026.
+\newblock arXiv:2605.27921.
+
+\bibitem[Dathathri et~al.(2024)Dathathri, See, Ghaisas,
+  et~al.]{dathathri2024synthid}
+Sumanth Dathathri, Abigail See, Sumedh Ghaisas, et~al.
+\newblock Scalable watermarking for identifying large language model outputs.
+\newblock \emph{Nature}, 634:\penalty0 818--823, 2024.
+\newblock \doi{10.1038/s41586-024-08025-4}.
+
+\bibitem[Dhingra and Pruthi(2026)]{dhingra2026halo}
+Bhuwan Dhingra and Danish Pruthi.
+\newblock Agents can use base models to evade {AI} detection, 2026.
+\newblock arXiv:2609.31876.
+
+\bibitem[Dugan et~al.(2024)Dugan, Hwang, Trhl{\'i}k, Ludan, Zhu, Xu, Ippolito,
+  and Callison-Burch]{dugan2024raid}
+Liam Dugan, Alyssa Hwang, Filip Trhl{\'i}k, Josh~Magnus Ludan, Andrew Zhu,
+  Hainiu Xu, Daphne Ippolito, and Chris Callison-Burch.
+\newblock {RAID}: A shared benchmark for robust evaluation of machine-generated
+  text detectors.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, pages 12463--12492.
+  Association for Computational Linguistics, 2024.
+\newblock \doi{10.18653/v1/2024.acl-long.674}.
+
+\bibitem[Dycke et~al.(2026)Dycke, Sakharova, Daheim, and
+  Gurevych]{dycke2026aitdna}
+Nils Dycke, Marina Sakharova, Nico Daheim, and Iryna Gurevych.
+\newblock ``{Y}our {AI} text is not mine'': Redefining and evaluating
+  {AI}-generated text detection under realistic assumptions, 2026.
+\newblock arXiv:2606.04906.
+
+\bibitem[Fabbri et~al.(2019)Fabbri, Li, She, Li, and
+  Radev]{fabbri2019multinews}
+Alexander Fabbri, Irene Li, Tianwei She, Suyi Li, and Dragomir Radev.
+\newblock {Multi-News}: A large-scale multi-document summarization dataset and
+  abstractive hierarchical model.
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics}, pages 1074--1084. Association for
+  Computational Linguistics, 2019.
+\newblock \doi{10.18653/v1/P19-1102}.
+
+\bibitem[Gehrmann et~al.(2019)Gehrmann, Strobelt, and Rush]{gehrmann2019gltr}
+Sebastian Gehrmann, Hendrik Strobelt, and Alexander~M. Rush.
+\newblock {GLTR}: Statistical detection and visualization of generated text.
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics: System Demonstrations}, pages 111--116.
+  Association for Computational Linguistics, 2019.
+
+\bibitem[Glickenhaus et~al.(2026{\natexlab{a}})Glickenhaus, Thai, Russell,
+  Masrour, Han, Spero, and Emi]{glickenhaus2026pangram}
+Ben Glickenhaus, Katherine Thai, Jenna Russell, Elyas Masrour, Yue Han, Max
+  Spero, and Bradley Emi.
+\newblock Pangram 4 {Technical Report}, 2026{\natexlab{a}}.
+\newblock arXiv:2607.27183.
+
+\bibitem[Glickenhaus et~al.(2026{\natexlab{b}})Glickenhaus, Thai, Spero, Emi,
+  and Aerts]{glickenhaus2026pangram42}
+Ben Glickenhaus, Katherine Thai, Max Spero, Bradley Emi, and Annamieka Aerts.
+\newblock Pangram 4.2 model card.
+\newblock \url{https://www.pangram.com/research/model-card/pangram-4-2},
+  2026{\natexlab{b}}.
+\newblock Released 23 December 2026.
+
+\bibitem[Guo et~al.(2025)Guo, Yang, Zhang, Song, Wang, Zhu,
+  et~al.]{deepseekai2025r1}
+Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Peiyi Wang, Qihao Zhu,
+  et~al.
+\newblock {DeepSeek-R1}: Incentivizing reasoning capability in {LLMs} via
+  reinforcement learning, 2025.
+\newblock arXiv:2501.12948.
+
+\bibitem[Guo et~al.(2026)Guo, Xie, Li, and Li]{guo2026scdg}
+Peijia Guo, Wenxuan Xie, ZiGuang Li, and Ming Li.
+\newblock Beyond representational similarity: Source-conditioned
+  description-length gain for generative plagiarism detection and candidate
+  source reranking, 2026.
+\newblock arXiv:2608.03859.
+
+\bibitem[Hans et~al.(2024)Hans, Schwarzschild, Cherepanova, Kazemi, Saha,
+  Goldblum, Geiping, and Goldstein]{hans2024binoculars}
+Abhimanyu Hans, Avi Schwarzschild, Valeriia Cherepanova, Hamid Kazemi,
+  Aniruddha Saha, Micah Goldblum, Jonas Geiping, and Tom Goldstein.
+\newblock Spotting {LLMs} with {Binoculars}: Zero-shot detection of
+  machine-generated text.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning}, volume 235 of \emph{Proceedings of Machine Learning Research},
+  pages 17519--17537, 2024.
+
+\bibitem[Hao et~al.(2026)Hao, Wang, Leng, Chen, Ren, and Wang]{hao2026mcrp}
+Junfeng Hao, Wenxian Wang, Tao Leng, Xingshu Chen, Hao Ren, and Haizhou Wang.
+\newblock Robust {LLM}-generated text detection through matched
+  conditional-response probing, 2026.
+\newblock arXiv:2610.38312.
+
+\bibitem[Huang et~al.(2026)Huang, Zhu, Wen, and Dou]{huang2026rag}
+Zhaoheng Huang, Yutao Zhu, Ji-Rong Wen, and Zhicheng Dou.
+\newblock {LLM}-generated text may harm your retrieval! {A} robust detection
+  strategy for retrieval-augmented generation.
+\newblock In \emph{Proceedings of the 64th Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, pages 31973--31988.
+  Association for Computational Linguistics, 2026.
+\newblock \doi{10.18653/v1/2026.acl-long.1475}.
+
+\bibitem[Kirchenbauer et~al.(2023)Kirchenbauer, Geiping, Wen, Katz, Miers, and
+  Goldstein]{kirchenbauer2023watermark}
+John Kirchenbauer, Jonas Geiping, Yuxin Wen, Jonathan Katz, Ian Miers, and Tom
+  Goldstein.
+\newblock A watermark for large language models.
+\newblock In \emph{Proceedings of the 40th International Conference on Machine
+  Learning}, volume 202 of \emph{Proceedings of Machine Learning Research},
+  pages 17061--17084, 2023.
+
+\bibitem[Krishna et~al.(2023)Krishna, Song, Karpinska, Wieting, and
+  Iyyer]{krishna2023paraphrasing}
+Kalpesh Krishna, Yixiao Song, Marzena Karpinska, John Wieting, and Mohit Iyyer.
+\newblock Paraphrasing evades detectors of {AI}-generated text, but retrieval
+  is an effective defense.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~36, pages 27469--27500, 2023.
+
+\bibitem[Liang et~al.(2023)Liang, Yuksekgonul, Mao, Wu, and Zou]{liang2023gpt}
+Weixin Liang, Mert Yuksekgonul, Yining Mao, Eric Wu, and James Zou.
+\newblock {GPT} detectors are biased against non-native {English} writers.
+\newblock \emph{Patterns}, 4\penalty0 (7):\penalty0 100779, 2023.
+\newblock \doi{10.1016/j.patter.2023.100779}.
+
+\bibitem[Lu et~al.(2020)Lu, Dong, and Charlin]{lu2020multixscience}
+Yao Lu, Yue Dong, and Laurent Charlin.
+\newblock Multi-{XS}cience: A large-scale dataset for extreme multi-document
+  summarization of scientific articles.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, pages 8068--8074. Association for
+  Computational Linguistics, 2020.
+\newblock \doi{10.18653/v1/2020.emnlp-main.648}.
+
+\bibitem[Sadasivan et~al.(2025)Sadasivan, Kumar, Balasubramanian, Wang, and
+  Feizi]{sadasivan2024can}
+Vinu~Sankar Sadasivan, Aounon Kumar, Sriram Balasubramanian, Wenxiao Wang, and
+  Soheil Feizi.
+\newblock Can {AI}-generated text be reliably detected? {S}tress testing {AI}
+  text detectors under various attacks.
+\newblock \emph{Transactions on Machine Learning Research}, 2025.
+
+\bibitem[Shen et~al.(2022)Shen, Lo, Yu, Dahlberg, Schlanger, and
+  Downey]{shen2022multilexsum}
+Zejiang Shen, Kyle Lo, Lauren Yu, Nathan Dahlberg, Margo Schlanger, and Doug
+  Downey.
+\newblock {Multi-LexSum}: Real-world summaries of civil rights lawsuits at
+  multiple granularities.
+\newblock In \emph{Advances in Neural Information Processing Systems (Datasets
+  and Benchmarks Track)}, volume~35, 2022.
+
+\bibitem[Su et~al.(2026)Su, Ye, Gong, Xu, Zhu, Livieri, and Shi]{su2026reader}
+Pingfan Su, Kai Ye, Shijin Gong, Erhan Xu, Jin Zhu, Giulia Livieri, and
+  Chengchun Shi.
+\newblock {READER}: Reasoning-enhanced {AI}-generated text detection, 2026.
+\newblock arXiv:2605.25281.
+
+\bibitem[Taguchi et~al.(2024)Taguchi, Gu, and Sakurai]{taguchi2024prompts}
+Kaito Taguchi, Yujie Gu, and Kouichi Sakurai.
+\newblock The impact of prompts on zero-shot detection of {AI}-generated text,
+  2024.
+\newblock arXiv:2403.20127.
+
+\bibitem[Tang et~al.(2026)Tang, Li, Wang, Yang, Liu, Liu, and
+  Zhang]{tang2026cpd}
+Yifan Tang, Jingran Li, Yihao Wang, Zhen Yang, Jianyi Liu, Gongshen Liu, and
+  Ru~Zhang.
+\newblock Beyond fixed-context likelihood: Zero-shot {AI}-generated text
+  detection via context perturbation discrepancy, 2026.
+\newblock arXiv:2611.32778.
+
+\bibitem[Thai et~al.(2026)Thai, Emi, Masrour, and Iyyer]{thai2025editlens}
+Katherine Thai, Bradley Emi, Elyas Masrour, and Mohit Iyyer.
+\newblock {EditLens}: Quantifying the extent of {AI} editing in text.
+\newblock In \emph{International Conference on Learning Representations}, 2026.
+
+\bibitem[Tolstykh et~al.(2024)Tolstykh, Tsybina, Yakubson, Gordeev, Dokholyan,
+  and Kuprashevich]{tolstykh2024gigacheck}
+Irina Tolstykh, Aleksandra Tsybina, Sergey Yakubson, Aleksandr Gordeev,
+  Vladimir Dokholyan, and Maksim Kuprashevich.
+\newblock {GigaCheck}: Detecting {LLM}-generated content via object-centric
+  span localization, 2024.
+\newblock arXiv:2410.23728.
+
+\bibitem[Wang et~al.(2025)Wang, McInerney, Wang, and Kallus]{wang2025eat}
+Xi~Wang, James McInerney, Lequn Wang, and Nathan Kallus.
+\newblock Entropy after \texttt{</Think>} for reasoning model early exiting,
+  2025.
+\newblock arXiv:2509.26522.
+
+\bibitem[Warner et~al.(2024)Warner, Chaffin, Clavi{\'e}, Weller, Hallstr{\"o}m,
+  Taghadouini, Gallagher, Biswas, Ladhak, Aarsen, Cooper, Adams, Howard, and
+  Poli]{warner2024modernbert}
+Benjamin Warner, Antoine Chaffin, Benjamin Clavi{\'e}, Orion Weller, Oskar
+  Hallstr{\"o}m, Said Taghadouini, Alexis Gallagher, Raja Biswas, Faisal
+  Ladhak, Tom Aarsen, Nathan Cooper, Griffin Adams, Jeremy Howard, and Iacopo
+  Poli.
+\newblock Smarter, better, faster, longer: A modern bidirectional encoder for
+  fast, memory efficient, and long context finetuning and inference, 2024.
+\newblock arXiv:2412.13663.
+
+\bibitem[Xu et~al.(2026)Xu, Zhong, Raghunathan, Fang, and Kolter]{xu2026base}
+Yixuan~Even Xu, Ziqian Zhong, Aditi Raghunathan, Fei Fang, and J.~Zico Kolter.
+\newblock Base models look human to {AI} detectors, 2026.
+\newblock arXiv:2605.19516.
+
+\bibitem[Yang et~al.(2024)Yang, Yang, Zhang, Hui, Zheng, Yu, Li, Liu, Huang,
+  Wei, et~al.]{yang2024qwen25}
+An~Yang, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo~Zheng, Bowen Yu,
+  Chengyuan Li, Dayiheng Liu, Fei Huang, Haoran Wei, et~al.
+\newblock {Qwen2.5} {Technical Report}, 2024.
+\newblock arXiv:2412.15115.
+
+\bibitem[Yang et~al.(2025)Yang, Li, Yang, Zhang, Hui, Zheng, Yu, Gao, Huang,
+  Lv, et~al.]{yang2025qwen3}
+An~Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo~Zheng, Bowen
+  Yu, Chang Gao, Chengen Huang, Chenxu Lv, et~al.
+\newblock {Qwen3} {Technical Report}, 2025.
+\newblock arXiv:2505.09388.
+
+\end{thebibliography}

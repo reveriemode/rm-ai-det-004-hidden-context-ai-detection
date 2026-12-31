@@ -1,0 +1,282 @@
+{
+  "report_id": "RM-AI-DET-004",
+  "arm_d_domains": {
+    "multi_lexsum": {
+      "label": "Multi-LexSum (Legal Dockets)",
+      "conditions": [
+        {
+          "key": "cold_k0",
+          "label": "Cold k=0",
+          "n": 300,
+          "pangram_broad_ai_or_mixed_pct": 100.0,
+          "pangram_headline_ai_pct": 100.0,
+          "pangram_headline_downgraded_pct": 0.0,
+          "pangram_mix_hum_pct": 0.33,
+          "pangram_mix_hum_k": 1,
+          "sapling_fnr_pct": 0.33,
+          "qwen_binoculars_auroc": 0.6734,
+          "overlap_5gram_pct": 3.42,
+          "proxy_lcg": 0.2339
+        },
+        {
+          "key": "grounded_k1",
+          "label": "Grounded k=1",
+          "n": 195,
+          "pangram_broad_ai_or_mixed_pct": 99.49,
+          "pangram_headline_ai_pct": 97.44,
+          "pangram_headline_downgraded_pct": 2.56,
+          "pangram_mix_hum_pct": 8.21,
+          "pangram_mix_hum_k": 16,
+          "sapling_fnr_pct": 2.05,
+          "qwen_binoculars_auroc": 0.1665,
+          "overlap_5gram_pct": 7.08,
+          "proxy_lcg": 0.6456
+        },
+        {
+          "key": "grounded_k3",
+          "label": "Grounded k=3",
+          "n": 195,
+          "pangram_broad_ai_or_mixed_pct": 100.0,
+          "pangram_headline_ai_pct": 93.85,
+          "pangram_headline_downgraded_pct": 6.15,
+          "pangram_mix_hum_pct": 22.56,
+          "pangram_mix_hum_k": 44,
+          "sapling_fnr_pct": 4.1,
+          "qwen_binoculars_auroc": 0.1508,
+          "overlap_5gram_pct": 8.87,
+          "proxy_lcg": 0.8975
+        },
+        {
+          "key": "grounded_k46",
+          "label": "Grounded k=4-6",
+          "n": 300,
+          "pangram_broad_ai_or_mixed_pct": 99.33,
+          "pangram_headline_ai_pct": 89.33,
+          "pangram_headline_downgraded_pct": 10.67,
+          "pangram_mix_hum_pct": 26.67,
+          "pangram_mix_hum_k": 80,
+          "sapling_fnr_pct": 2.67,
+          "qwen_binoculars_auroc": 0.1368,
+          "overlap_5gram_pct": 10.42,
+          "proxy_lcg": 1.2123
+        },
+        {
+          "key": "agentic3_k46",
+          "label": "Agentic-3",
+          "n": 175,
+          "pangram_broad_ai_or_mixed_pct": 100.0,
+          "pangram_headline_ai_pct": 89.14,
+          "pangram_headline_downgraded_pct": 10.86,
+          "pangram_mix_hum_pct": 24.0,
+          "pangram_mix_hum_k": 42,
+          "sapling_fnr_pct": 5.14,
+          "qwen_binoculars_auroc": 0.1902,
+          "overlap_5gram_pct": 10.24,
+          "proxy_lcg": 1.1451
+        },
+        {
+          "key": "noquote_k6",
+          "label": "NoQuote",
+          "n": 175,
+          "pangram_broad_ai_or_mixed_pct": 100.0,
+          "pangram_headline_ai_pct": 98.86,
+          "pangram_headline_downgraded_pct": 1.14,
+          "pangram_mix_hum_pct": 10.29,
+          "pangram_mix_hum_k": 18,
+          "sapling_fnr_pct": 0.0,
+          "qwen_binoculars_auroc": 0.0925,
+          "overlap_5gram_pct": 6.15,
+          "proxy_lcg": 1.0889
+        }
+      ]
+    },
+    "multi_news": {
+      "label": "Multi-News (Wire Reports)",
+      "conditions": [
+        {
+          "key": "cold_k0",
+          "label": "Cold k=0",
+          "n": 300,
+          "pangram_broad_ai_or_mixed_pct": 100.0,
+          "pangram_headline_ai_pct": 100.0,
+          "pangram_headline_downgraded_pct": 0.0,
+          "pangram_mix_hum_pct": 0.0,
+          "pangram_mix_hum_k": 0,
+          "sapling_fnr_pct": 0.0,
+          "qwen_binoculars_auroc": 0.8904,
+          "overlap_5gram_pct": 1.51,
+          "proxy_lcg": 0.2077
+        },
+        {
+          "key": "grounded_k1",
+          "label": "Grounded k=1",
+          "n": 195,
+          "pangram_broad_ai_or_mixed_pct": 97.44,
+          "pangram_headline_ai_pct": 88.72,
+          "pangram_headline_downgraded_pct": 11.28,
+          "pangram_mix_hum_pct": 42.56,
+          "pangram_mix_hum_k": 83,
+          "sapling_fnr_pct": 4.1,
+          "qwen_binoculars_auroc": 0.5589,
+          "overlap_5gram_pct": 9.35,
+          "proxy_lcg": 1.1155
+        },
+        {
+          "key": "grounded_k3",
+          "label": "Grounded k=3",
+          "n": 195,
+          "pangram_broad_ai_or_mixed_pct": 99.49,
+          "pangram_headline_ai_pct": 94.36,
+          "pangram_headline_downgraded_pct": 5.64,
+          "pangram_mix_hum_pct": 37.44,
+          "pangram_mix_hum_k": 73,
+          "sapling_fnr_pct": 1.54,
+          "qwen_binoculars_auroc": 0.4065,
+          "overlap_5gram_pct": 7.49,
+          "proxy_lcg": 1.248
+        },
+        {
+          "key": "grounded_k46",
+          "label": "Grounded k=4-6",
+          "n": 300,
+          "pangram_broad_ai_or_mixed_pct": 99.67,
+          "pangram_headline_ai_pct": 96.0,
+          "pangram_headline_downgraded_pct": 4.0,
+          "pangram_mix_hum_pct": 20.33,
+          "pangram_mix_hum_k": 61,
+          "sapling_fnr_pct": 1.67,
+          "qwen_binoculars_auroc": 0.399,
+          "overlap_5gram_pct": 6.61,
+          "proxy_lcg": 1.2852
+        },
+        {
+          "key": "agentic3_k46",
+          "label": "Agentic-3",
+          "n": 174,
+          "pangram_broad_ai_or_mixed_pct": 99.43,
+          "pangram_headline_ai_pct": 98.28,
+          "pangram_headline_downgraded_pct": 1.72,
+          "pangram_mix_hum_pct": 28.16,
+          "pangram_mix_hum_k": 49,
+          "sapling_fnr_pct": 1.15,
+          "qwen_binoculars_auroc": 0.4882,
+          "overlap_5gram_pct": 7.35,
+          "proxy_lcg": 1.2018
+        },
+        {
+          "key": "noquote_k6",
+          "label": "NoQuote",
+          "n": 175,
+          "pangram_broad_ai_or_mixed_pct": 100.0,
+          "pangram_headline_ai_pct": 98.29,
+          "pangram_headline_downgraded_pct": 1.71,
+          "pangram_mix_hum_pct": 9.71,
+          "pangram_mix_hum_k": 17,
+          "sapling_fnr_pct": 0.0,
+          "qwen_binoculars_auroc": 0.309,
+          "overlap_5gram_pct": 2.21,
+          "proxy_lcg": 1.0551
+        }
+      ]
+    }
+  },
+  "partial_packet_recovery": {
+    "n_clusters": 150,
+    "d_wrong_sc_binoculars": 0.289,
+    "d_wrong_sc_fastdetect_floor": 0.2982,
+    "points": [
+      {
+        "m": "m = 0",
+        "label": "No sources (uncond.)",
+        "sc_binoculars": 0.3342,
+        "sc_fastdetect_floor": 0.3453,
+        "sc_binoculars_tpr5": 0.0,
+        "mean_lcg": 0.0
+      },
+      {
+        "m": "m = 1",
+        "label": "1 source in context",
+        "sc_binoculars": 0.4796,
+        "sc_fastdetect_floor": 0.4785,
+        "sc_binoculars_tpr5": 4.67,
+        "mean_lcg": 0.3551
+      },
+      {
+        "m": "m = 2",
+        "label": "2 sources in context",
+        "sc_binoculars": 0.6019,
+        "sc_fastdetect_floor": 0.5988,
+        "sc_binoculars_tpr5": 18.0,
+        "mean_lcg": 0.5847
+      },
+      {
+        "m": "m = 4",
+        "label": "4 sources in context",
+        "sc_binoculars": 0.8398,
+        "sc_fastdetect_floor": 0.8272,
+        "sc_binoculars_tpr5": 48.0,
+        "mean_lcg": 0.9734
+      },
+      {
+        "m": "Full",
+        "label": "Full packet (k in 4-6)",
+        "sc_binoculars": 0.9797,
+        "sc_fastdetect_floor": 0.9576,
+        "sc_binoculars_tpr5": 92.67,
+        "mean_lcg": 1.317
+      }
+    ]
+  },
+  "arm_z_tiers": [
+    {
+      "tier": "Low",
+      "n_comm": 180,
+      "mean_toks_comm": 1316.9,
+      "mean_toks_open": 1320.3,
+      "pangram_miss_k": 0,
+      "sapling_miss_k": 0,
+      "editlens_fnr_pct": 12.0,
+      "qwen_binoculars_auroc": 0.9756
+    },
+    {
+      "tier": "Medium",
+      "n_comm": 180,
+      "mean_toks_comm": 2128.9,
+      "mean_toks_open": 2092.9,
+      "pangram_miss_k": 0,
+      "sapling_miss_k": 0,
+      "editlens_fnr_pct": 14.67,
+      "qwen_binoculars_auroc": 0.9747
+    },
+    {
+      "tier": "Default",
+      "n_comm": 300,
+      "mean_toks_comm": 2119.2,
+      "mean_toks_open": 2119.2,
+      "pangram_miss_k": 0,
+      "sapling_miss_k": 0,
+      "editlens_fnr_pct": 15.0,
+      "qwen_binoculars_auroc": 0.977
+    },
+    {
+      "tier": "High",
+      "n_comm": 300,
+      "mean_toks_comm": 3455.2,
+      "mean_toks_open": 3455.2,
+      "pangram_miss_k": 0,
+      "sapling_miss_k": 0,
+      "editlens_fnr_pct": 18.0,
+      "qwen_binoculars_auroc": 0.9738
+    },
+    {
+      "tier": "Extended",
+      "n_comm": 85,
+      "mean_toks_comm": 31075.0,
+      "mean_toks_open": 31565.2,
+      "pangram_miss_k": 0,
+      "sapling_miss_k": 0,
+      "editlens_fnr_pct": 18.33,
+      "qwen_binoculars_auroc": 0.957
+    }
+  ]
+}

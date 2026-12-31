@@ -1,0 +1,27 @@
+# Python & build caches
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# LaTeX intermediates
+paper/*.aux
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+
+# Raw corpora, source packets, and raw commercial API response dumps (docket privacy firewall)
+*.jsonl
+raw_commercial/
+open_sc_cache/
+data/
+
+# Private lab governance & author pre-read course (excluded from standalone public repo export)
+internal/

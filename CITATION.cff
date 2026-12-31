@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or paper in your research, please cite it using the metadata below."
+title: "Hidden Context in AI Text Detection: Thinking-Budget Invariance, Source-Grounded Synthesis, and Source-Conditioned Recovery"
+type: software
+authors:
+  - family-names: "Khan"
+    given-names: "Mohammed Sameer"
+    affiliation: "Reverie Mode"
+    email: "sameer@reveriemode.org"
+license: "MIT"
+url: "https://reveriemode.org/research/ai-detection/004-hidden-context-ai-detection"
+repository-code: "https://github.com/reveriemode/rm-ai-det-004-hidden-context-ai-detection"
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "Khan"
+      given-names: "Mohammed Sameer"
+      affiliation: "Reverie Mode"
+  title: "Hidden Context in AI Text Detection: Thinking-Budget Invariance, Source-Grounded Synthesis, and Source-Conditioned Recovery"
+  year: 2026
+  institution:
+    name: "Reverie Mode"
+  notes: "Reverie Mode Technical Report RM-AI-DET-004"

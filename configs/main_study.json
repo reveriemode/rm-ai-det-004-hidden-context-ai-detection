@@ -1,0 +1,93 @@
+{
+  "report_id": "RM-AI-DET-004",
+  "stage": "main_study",
+  "pre_specified_status": "cryptographically_frozen_sha256_prior_to_scoring",
+  "total_scored_rows": 5806,
+  "composition": {
+    "unique_study_passages": 5690,
+    "ai_cli_passages": 4878,
+    "ai_whitebox_qwen3_4b_passages": 62,
+    "human_cited_unique_passages": 750,
+    "whitebox_shared_human_rows": 16,
+    "determinism_repeat_calls": 100
+  },
+  "scoring_panels": {
+    "commercial_panel_rows": 4424,
+    "local_open_supplement_rows": 1304,
+    "whitebox_local_rows": 78
+  },
+  "corpora": {
+    "multi_lexsum": {
+      "version": "v20220616",
+      "clusters": 300,
+      "k_full_set": [4, 5, 6],
+      "commercial_scored": true
+    },
+    "multi_news": {
+      "version": "acl2019",
+      "clusters": 300,
+      "k_full_set": [6],
+      "commercial_scored": true
+    },
+    "multi_xscience": {
+      "version": "emnlp2020",
+      "clusters": 150,
+      "k_full_set": [6],
+      "commercial_scored": false
+    }
+  },
+  "generators": {
+    "closed_zero_retention_cli": [
+      "claude-opus-5-6",
+      "claude-sonnet-5-6",
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5",
+      "gpt-6-luna"
+    ],
+    "local_whitebox": "Qwen/Qwen3-4B-Instruct-2507"
+  },
+  "prose_and_packets": {
+    "min_words_whitespace": 330,
+    "max_words_whitespace": 395,
+    "max_billing_words": 398,
+    "exact_pangram_credits_per_text": 4,
+    "max_packet_tokens": 6000,
+    "packet_tokenizer": "Qwen/Qwen3-4B-Instruct-2507"
+  },
+  "detectors": {
+    "commercial": {
+      "pangram_version": "4.2",
+      "sapling_version": "20261210",
+      "sapling_zero_retention": true
+    },
+    "open_zero_shot": {
+      "observer": "Qwen/Qwen2.5-1.5B-Instruct",
+      "performer": "Qwen/Qwen3-4B-Instruct-2507",
+      "canonical_fastdetect": "EleutherAI/gpt-neo-2.7B",
+      "context_window_tokens": 32768
+    },
+    "open_supervised": [
+      "ml-resources/editlens_roberta-large",
+      "GeorgeDrayson/modernbert-ai-detection-raid-mage"
+    ]
+  },
+  "statistics": {
+    "tost_equivalence_margin_pp": 3.0,
+    "tost_ci_level": 0.90,
+    "bootstrap_draws": 10000,
+    "holm_fwer_alpha": 0.01,
+    "clopper_pearson_one_sided_level": 0.95,
+    "sc_detect_tau_h_nats": 0.25,
+    "sc_detect_sigma_min_sq": 0.05,
+    "conformal_alpha": 0.05,
+    "oof_folds": 5,
+    "oof_fold_assignment_file": "results/oof_folds_600.json"
+  },
+  "locked_sha256_manifests": {
+    "gate3_main_commercial_texts.jsonl": "161dd44db97ab28579d7b47e35e24cedbcc0bdcc51c783da0f94c130f114d216",
+    "gate3_local_supplement_texts.jsonl": "864907b92ca8eac8465fe132e83042ae3cf375d31ea5cbd6a8d2830b65fc045e",
+    "gate3_traces_z.jsonl": "4b576b3c9dd6bdb52e6b2524746a279692eb9c64e1a70a122ad8a63b5fe771f9",
+    "gate3_whitebox_qwen3_4b_texts.jsonl": "0a96679b9993e0d6b3e8745fe406c44242348d4e888866fb83e1fe0fd084e1d6",
+    "gate3_whitebox_traces_z.jsonl": "7af7f52ec96d80a8247c881fe5ee31acc7d3986840d14ed6dc8a0565398d3988"
+  }
+}
