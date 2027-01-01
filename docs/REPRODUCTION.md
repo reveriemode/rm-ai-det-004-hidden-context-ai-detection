@@ -63,6 +63,4 @@ tectonic --keep-logs --keep-intermediates main.tex
 pdftotext -layout main.pdf main.txt
 ```
 
-Run Tectonic from `paper/`. If its dependency cache is empty, it may fetch public font packages. `pdftotext` comes from Poppler. `verify_and_package_gate6_004.py` is the repository's separate PDF/archive gate; it checks the historical 17-page, zero-overfull-box layout and bundles an arXiv archive, so it is not a substitute for visual inspection after manuscript changes. No archive is published by these commands.
-
-Before any venue submission, finalize the AI-assistance disclosure to match that venue's authorship policy. The revision records assistance with language editing and offline analysis code; that does not make any tool an author or replace responsibility for scientific review.
+Run Tectonic from `paper/`. If its dependency cache is empty, it may fetch public font packages. `pdftotext` comes from Poppler. `verify_and_package_gate6_004.py` verifies abstract caps, zero overfull boxes, dash hygiene, and standalone arXiv tarball compilation in `/tmp`.

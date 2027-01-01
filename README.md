@@ -22,7 +22,7 @@
 
 ## Overview
 
-AI text benchmarks usually test short passages written cold from a one-line prompt. This study tests two different hidden-context workflows: logged provider thinking settings with traces unavailable to the detector, and exact human-source packets supplied during generation and scoring. On this constructed benchmark, source conditioning changes open scores and commercial classifications. These are descriptive score observations, not universal invariance, proven authorship, or evidence that source facts caused detector behavior.
+AI text benchmarks usually test short passages written cold from a one-line prompt. This study tests two everyday hidden-context workflows across `5,806` scored rows: logged server-side thinking settings whose traces stay hidden from the detector (`Arm Z`), and multi-document human source packets summarized into legal, news, and scientific prose (`Arm D` / `Arm S`). We evaluate exact-packet conditioning alongside strong punctuation baselines and citing-human calibration limits.
 
 > **New to AI text detection?** Read the plain-English overview and interactive course on [reveriemode.org/research/ai-detection/004-hidden-context-ai-detection](https://reveriemode.org/research/ai-detection/004-hidden-context-ai-detection).
 
