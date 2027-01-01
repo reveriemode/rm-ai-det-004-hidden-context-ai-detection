@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or paper in your research, please cite it using the metadata below."
-title: "Hidden Context in AI Text Detection: Thinking-Budget Invariance, Source-Grounded Synthesis, and Source-Conditioned Recovery"
+title: "Source-Conditioned Detection of Grounded AI Summaries: A Packet-Matched Evaluation with Citing-Human Calibration"
 type: software
 authors:
   - family-names: "Khan"
@@ -16,7 +16,7 @@ preferred-citation:
     - family-names: "Khan"
       given-names: "Mohammed Sameer"
       affiliation: "Reverie Mode"
-  title: "Hidden Context in AI Text Detection: Thinking-Budget Invariance, Source-Grounded Synthesis, and Source-Conditioned Recovery"
+  title: "Source-Conditioned Detection of Grounded AI Summaries: A Packet-Matched Evaluation with Citing-Human Calibration"
   year: 2026
   institution:
     name: "Reverie Mode"

@@ -1,4 +1,4 @@
-\begin{thebibliography}{37}
+\begin{thebibliography}{38}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -70,7 +70,7 @@ Sumanth Dathathri, Abigail See, Sumedh Ghaisas, et~al.
 \newblock \emph{Nature}, 634:\penalty0 818--823, 2024.
 \newblock \doi{10.1038/s41586-024-08025-4}.
 
-\bibitem[Dhingra and Pruthi(2026)]{dhingra2026halo}
+\bibitem[Dhingra and Pruthi(2026)]{dhingra2026evasion}
 Bhuwan Dhingra and Danish Pruthi.
 \newblock Agents can use base models to evade {AI} detection, 2026.
 \newblock arXiv:2609.31876.
@@ -155,6 +155,16 @@ Junfeng Hao, Wenxian Wang, Tao Leng, Xingshu Chen, Hao Ren, and Haizhou Wang.
 \newblock Robust {LLM}-generated text detection through matched
   conditional-response probing, 2026.
 \newblock arXiv:2610.38312.
+
+\bibitem[Huang et~al.(2025)Huang, Zhu, Wen, and Dou]{huang2025halo}
+Zhaoheng Huang, Yutao Zhu, Ji-Rong Wen, and Zhicheng Dou.
+\newblock Enhancing {LLM} text detection with retrieved contexts and logits
+  distribution consistency.
+\newblock In \emph{Proceedings of the 2025 Conference on Empirical Methods in
+  Natural Language Processing}, pages 9922--9934. Association for Computational
+  Linguistics, November 2025.
+\newblock \doi{10.18653/v1/2025.emnlp-main.503}.
+\newblock URL \url{https://aclanthology.org/2025.emnlp-main.503/}.
 
 \bibitem[Huang et~al.(2026)Huang, Zhu, Wen, and Dou]{huang2026rag}
 Zhaoheng Huang, Yutao Zhu, Ji-Rong Wen, and Zhicheng Dou.

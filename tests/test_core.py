@@ -197,7 +197,8 @@ def test_tex_number_audit_and_privacy_firewall() -> None:
     report = json.loads(proc.stdout)
     assert report["status"] == "TEX_NUMBER_AUDIT_PASS"
     assert report["unmatched_count"] == 0
-    assert report["numeric_tokens_checked"] == 838
+    # Three explicit comparator values were added during causal-claim review.
+    assert report["numeric_tokens_checked"] == 841
 
     # Ensure zero raw corpus JSONL files exist outside internal/
     public_jsonls = [

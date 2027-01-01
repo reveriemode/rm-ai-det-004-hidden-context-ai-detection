@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/poster-1600x900.png" alt="Reverie Mode RM-AI-DET-004: Hidden Context in AI Text Detection" width="100%" />
+  <img src="assets/poster-1600x900.png" alt="Reverie Mode RM-AI-DET-004: Source-Conditioned Detection of Grounded AI Summaries" width="100%" />
 </p>
 
 <p align="center">
@@ -22,18 +22,18 @@
 
 ## Overview
 
-AI text benchmarks usually test short passages written cold from a one-line prompt. In everyday workflows, thousands of hidden tokens sit inside the model's context window before the first visible word appears: either server-side thinking traces stripped before delivery (`Arm Z`), or primary human documents summarized into legal, journalistic, or scientific prose (`Arm D`). Across `5,806` scored rows spanning five frontier models, one local white-box model (`Qwen3-4B-Instruct-2507`), and `750` pre-2022 human summaries, commercial classifiers and open zero-shot detectors break in completely different places.
+AI text benchmarks usually test short passages written cold from a one-line prompt. This study tests two different hidden-context workflows: logged provider thinking settings with traces unavailable to the detector, and exact human-source packets supplied during generation and scoring. On this constructed benchmark, source conditioning changes open scores and commercial classifications. These are descriptive score observations, not universal invariance, proven authorship, or evidence that source facts caused detector behavior.
 
-> **New to AI text detection?** Read the plain-English overview and 7-module interactive course on [reveriemode.org/research/ai-detection/004-hidden-context-ai-detection](https://reveriemode.org/research/ai-detection/004-hidden-context-ai-detection).
+> **New to AI text detection?** Read the plain-English overview and interactive course on [reveriemode.org/research/ai-detection/004-hidden-context-ai-detection](https://reveriemode.org/research/ai-detection/004-hidden-context-ai-detection).
 
 ---
 
 ## Key Findings
 
-1. **Commercial detectors hold zero misses under stripped thinking traces (`Arm Z`).** Scaling server-stripped thinking up to a `31,075.0`-token commercial extended mean (`31,565.2` open mean, `66,894` commercial max) yields `0 of 1,045` misses on `Pangram 4.2` (exact one-sided 95% Clopper-Pearson upper bound `0.29%`) and `0 of 1,045` misses on `Sapling`, while within-prompt open `Qwen Binoculars` scores dip modestly (`-0.60 SD`, `z = -12.00`).
+1. **Commercial labels did not change under the tested thinking-settings comparison (`Arm Z`).** Scaling server-stripped thinking up to a `31,075.0`-token commercial extended mean (`31,565.2` open mean, `66,894` commercial max) yields `0 of 1,045` misses on `Pangram 4.2` (exact one-sided 95% Clopper-Pearson upper bound `0.29%`) and `0 of 1,045` misses on `Sapling`, while within-prompt open `Qwen Binoculars` scores dip modestly (`-0.60 SD`, `z = -12.00`).
 2. **Commercial detectors stay sensitive on grounded summaries while shifting phrase-heavy prose into `Mixed` (`Arm D`).** On `600` length-trimmed pre-2022 human summaries, `Pangram 4.2` flags `0 of 600` (`0.00%`, UB `0.50%`) and `Sapling` flags `1 of 600` (`0.17%`). Across `2,079` grounded AI summaries, `Pangram 4.2` keeps a top-level `AI Generated` or `AI Detected` headline on `1,958 of 2,079` (`94.18%`) and catches `2,068 of 2,079` (`99.47%`) under `AI-or-Mixed`, while shifting `472 of 2,079` (`22.70%`) into its internal three-way `Mixed` tier (`42.56%` `Mix+Hum` on `k = 1` wire news and `26.67%` on `4-to-6-source` legal summaries).
-3. **Phrase overlap drives commercial `Mixed` shifts while unseen factual surprise collapses open zero-shot scorers.** Within-cluster fixed-effects regressions link `Pangram 4.2`'s three-way `Mixed` shift to 3-gram and 5-gram source phrase overlap (`r = 0.9108`, single-predictor FE `t = 10.33` and `t = 7.77`). By contrast, unconditioned factual token surprise collapses open zero-shot `Qwen` curvature (`0.7854` to `0.2670` AUROC) and `Qwen Binoculars` (`0.7803` to `0.2593` AUROC) below random chance even when all quotes are stripped (`NoQuote`, `t = -28.72`).
-4. **Full-packet `SC-Binoculars` restores open detection, while mismatched packets fail (`Arm S`).** Conditioning `SC-Binoculars` on the full `k in {4, 5, 6}` input packet lifts AUROC from `0.2593` to `0.9707` on the `600` commercial pairs (`0.9785` across `749` three-domain pairs), catching `526 of 600` (`87.67%`, 95% CI `[83.8%, 91.8%]`) summaries at `30 of 600` (`5.00%`) five-fold out-of-fold citing-human false alarms. Under superset packet mismatch (`k = 1` summaries scored against full truncated packets retaining `26%` of legal source-1 tokens), legal AUROC drops to `0.4019`.
+3. **Phrase overlap is associated with commercial `Mixed` shifts; open scores move with source conditioning.** The design does not distinguish factual surprise from vocabulary, entities, copied phrasing, discourse, or prompt packaging. Within-cluster fixed-effects regressions link `Pangram 4.2`'s three-way `Mixed` shift to 3-gram and 5-gram source phrase overlap (`r = 0.9108`, single-predictor FE `t = 10.33` and `t = 7.77`). By contrast, unconditioned factual token surprise collapses open zero-shot `Qwen` curvature (`0.7854` to `0.2670` AUROC) and `Qwen Binoculars` (`0.7803` to `0.2593` AUROC) below random chance even when all quotes are stripped (`NoQuote`, `t = -28.72`).
+4. **Exact-packet conditioning recovers discrimination, but a punctuation baseline nearly matches it.** Conditioning `SC-Binoculars` on the full `k in {4, 5, 6}` input packet lifts AUROC from `0.2593` to `0.9707` on the `600` commercial pairs (`0.9785` across `749` three-domain pairs), catching `526 of 600` (`87.67%`, 95% CI `[83.8%, 91.8%]`) summaries at `30 of 600` (`5.00%`) five-fold out-of-fold citing-human false alarms. Under superset packet mismatch (`k = 1` summaries scored against full truncated packets retaining `26%` of legal source-1 tokens), legal AUROC drops to `0.4019`.
 
 ---
 
@@ -70,14 +70,14 @@ uv sync --extra dev
 uv run pytest -q
 uv run ruff check src scripts tests
 
-# 3. Verify every numeric cell across Tables 1 to 8 in paper/main.tex (838 assertions)
+# 3. Verify 841 formatted numeric tokens in the paper
 uv run python scripts/audit_tex_numbers_004.py
 
 # 4. Run the offline prose, packet, LCG, and conformal sanity check (~1s)
 uv run python scripts/00_sanity.py
 ```
 
-Raw `Multi-LexSum` court dockets contain third-party attorney and party contact strings. To respect dataset licenses and privacy, raw corpora, source packets, and raw commercial API response dumps are excluded from this repository and rebuilt deterministically from public pre-2022 benchmarks using the SHA-256 manifests in [`results/manifests/`](results/manifests/). See [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md) and [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+Raw `Multi-LexSum` court dockets contain third-party attorney and party contact strings. The release excludes raw text and row-level commercial responses. Source identifiers and hashes can verify packet construction against upstream data, but do not reconstruct the generation, joint source-attribution, row-level scoring, or fold-level calibration analyses. See [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md) and [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
 ---
 
@@ -100,7 +100,7 @@ Raw `Multi-LexSum` court dockets contain third-party attorney and party contact 
 
 ```bibtex
 @misc{khan2026hiddencontext,
-  title         = {Hidden Context in AI Text Detection: Thinking-Budget Invariance, Source-Grounded Synthesis, and Source-Conditioned Recovery},
+  title         = {Source-Conditioned Detection of Grounded AI Summaries: A Packet-Matched Evaluation with Citing-Human Calibration},
   author        = {Khan, Mohammed Sameer},
   year          = {2026},
   howpublished  = {Reverie Mode Technical Report RM-AI-DET-004},

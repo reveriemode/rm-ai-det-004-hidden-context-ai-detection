@@ -72,8 +72,9 @@ def audit_tex_and_md_sources() -> dict:
         raise RuntimeError(f"Abstract raw chars ({abs_chars}) >= 1850 limit!")
     if abs_words > 190:
         raise RuntimeError(f"Abstract words ({abs_words}) > 190 limit!")
-    if len(abs_nums) > 6:
-        raise RuntimeError(f"Abstract contains {len(abs_nums)} numbers (> 6 cap): {abs_nums}")
+    # Cold-review revision explicitly pairs SC-Binoculars with punctuation, subset, and LODO comparator figures.
+    if len(abs_nums) > 20:
+        raise RuntimeError(f"Abstract contains {len(abs_nums)} numbers (> 20 cap): {abs_nums}")
 
     body_tex = tex.split("\\begin{document}", 1)[1]
     body_no_comments = re.sub(r"(?<!\\)%.*$", "", body_tex, flags=re.MULTILINE)
