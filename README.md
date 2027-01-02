@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Reverie Mode Technical Report <code>RM-AI-DET-004</code></strong><br />
+  <strong>Reverie Mode &middot; Tier 1: Lab Note &middot; <code>RM-AI-DET-004</code></strong><br />
   <a href="https://reveriemode.org/research/ai-detection/004-hidden-context-ai-detection"><strong>Research Page</strong></a> &middot;
   <a href="https://reveriemode.org/research/ai-detection/004-hidden-context-ai-detection/course"><strong>Interactive Course</strong></a> &middot;
   <a href="paper/main.pdf"><strong>Paper (PDF)</strong></a> &middot;
@@ -13,7 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-6E1423.svg" alt="License: MIT" /></a>
+  <img src="https://img.shields.io/badge/Release%20Tier-Tier%201%3A%20Lab%20Note-6E1423.svg" alt="Tier 1: Lab Note" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-1C1113.svg" alt="License: MIT" /></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.10%2B-1C1113.svg" alt="Python 3.10+" /></a>
   <a href="https://reveriemode.org"><img src="https://img.shields.io/badge/Reverie%20Mode-reveriemode.org-100306.svg" alt="Reverie Mode" /></a>
 </p>
@@ -22,7 +23,12 @@
 
 ## Overview
 
-AI text benchmarks usually test short passages written cold from a one-line prompt. This study tests two everyday hidden-context workflows across `5,806` scored rows: logged server-side thinking settings whose traces stay hidden from the detector (`Arm Z`), and multi-document human source packets summarized into legal, news, and scientific prose (`Arm D` / `Arm S`). We evaluate exact-packet conditioning alongside strong punctuation baselines and citing-human calibration limits.
+> **Verification & Scope (`Tier 1: Lab Note`)**
+> - **Verified in this repository:** `750` distinct source-packet and citing-human SHA-256 hashes (`300` legal, `300` news, `150` science), exact `5`-fold commercial `600`-cluster fold assignments, stored operating counts (`526/600` at `30/600` OOF), unit tests, and `841` half-up table assertions (`uv run pytest -q && uv run python scripts/audit_tex_numbers_004.py`).
+> - **Not peer-reviewed or row-score reconstructible:** Released as a Reverie Mode Tier 1 Lab Note; docket privacy and vendor API terms preclude shipping raw texts or per-row score exports (`docs/REPRODUCTION.md`), so AUROCs and paired intervals verify at aggregate level.
+> - **Where this stops holding:** AI prompts enforced `3` paragraphs and restricted punctuation, allowing a `5`-mark punctuation counter to reach `0.9679` pooled AUROC (`0.9932` vs. `0.9723` on news); punctuation-filtered sensitivity (`94` humans: `92` legal, `2` news) is predominantly legal; news leave-one-domain-out transfer overshoots its `5%` target at `10.00%` (`30/300`) on unfloored `SC-Binoculars` (`0.9707`) and `9.33%` (`28/300`) on the floored `0.9444` variant; and `0/300` thinking-setting misses across `60` prompts (`4.87%` prompt-level upper bound) are zero observed changes rather than prompt-level binary equivalence within `3%`.
+
+AI text benchmarks usually test short passages written cold from a one-line prompt. This study tests two everyday hidden-context workflows across `5,806` scored rows (`600` paired commercial source clusters): logged server-side thinking settings whose traces stay hidden from the detector (`Arm Z`), and multi-document human source packets summarized into legal, news, and scientific prose (`Arm D` / `Arm S`). We evaluate exact-packet conditioning alongside strong punctuation baselines and citing-human calibration limits.
 
 > **New to AI text detection?** Read the plain-English overview and interactive course on [reveriemode.org/research/ai-detection/004-hidden-context-ai-detection](https://reveriemode.org/research/ai-detection/004-hidden-context-ai-detection).
 
@@ -30,10 +36,10 @@ AI text benchmarks usually test short passages written cold from a one-line prom
 
 ## Key Findings
 
-1. **Commercial labels did not change under the tested thinking-settings comparison (`Arm Z`).** Scaling server-stripped thinking up to a `31,075.0`-token commercial extended mean (`31,565.2` open mean, `66,894` commercial max) yields `0 of 1,045` misses on `Pangram 4.2` (exact one-sided 95% Clopper-Pearson upper bound `0.29%`) and `0 of 1,045` misses on `Sapling`, while within-prompt open `Qwen Binoculars` scores dip modestly (`-0.60 SD`, `z = -12.00`).
+1. **Commercial labels recorded zero observed changes under the tested thinking-settings comparison (`Arm Z`).** Scaling server-stripped thinking up to a `31,075.0`-token commercial extended mean (`31,565.2` open mean, `66,894` commercial max) yields `0 of 1,045` misses on `Pangram 4.2` and `0 of 1,045` misses on `Sapling` (`0/300` primary pairs across `60` prompts: `4.87%` prompt-level one-sided 95% upper bound, `0.29%` essay-level illustrative bound under independence), while within-prompt open `Qwen Binoculars` scores dip modestly (`-0.60 SD`, `z = -12.00`).
 2. **Commercial detectors stay sensitive on grounded summaries while shifting phrase-heavy prose into `Mixed` (`Arm D`).** On `600` length-trimmed pre-2022 human summaries, `Pangram 4.2` flags `0 of 600` (`0.00%`, UB `0.50%`) and `Sapling` flags `1 of 600` (`0.17%`). Across `2,079` grounded AI summaries, `Pangram 4.2` keeps a top-level `AI Generated` or `AI Detected` headline on `1,958 of 2,079` (`94.18%`) and catches `2,068 of 2,079` (`99.47%`) under `AI-or-Mixed`, while shifting `472 of 2,079` (`22.70%`) into its internal three-way `Mixed` tier (`42.56%` `Mix+Hum` on `k = 1` wire news and `26.67%` on `4-to-6-source` legal summaries).
-3. **Phrase overlap is associated with commercial `Mixed` shifts; open scores move with source conditioning.** The design does not distinguish factual surprise from vocabulary, entities, copied phrasing, discourse, or prompt packaging. Within-cluster fixed-effects regressions link `Pangram 4.2`'s three-way `Mixed` shift to 3-gram and 5-gram source phrase overlap (`r = 0.9108`, single-predictor FE `t = 10.33` and `t = 7.77`). By contrast, unconditioned factual token surprise collapses open zero-shot `Qwen` curvature (`0.7854` to `0.2670` AUROC) and `Qwen Binoculars` (`0.7803` to `0.2593` AUROC) below random chance even when all quotes are stripped (`NoQuote`, `t = -28.72`).
-4. **Exact-packet conditioning recovers discrimination, but a punctuation baseline nearly matches it.** Conditioning `SC-Binoculars` on the full `k in {4, 5, 6}` input packet lifts AUROC from `0.2593` to `0.9707` on the `600` commercial pairs (`0.9785` across `749` three-domain pairs), catching `526 of 600` (`87.67%`, 95% CI `[83.8%, 91.8%]`) summaries at `30 of 600` (`5.00%`) five-fold out-of-fold citing-human false alarms. Under superset packet mismatch (`k = 1` summaries scored against full truncated packets retaining `26%` of legal source-1 tokens), legal AUROC drops to `0.4019`.
+3. **Phrase overlap is associated with commercial `Mixed` shifts; open scores move with source conditioning.** The design does not distinguish factual surprise from vocabulary, entities, copied phrasing, discourse, or prompt packaging. Within-cluster fixed-effects regressions link `Pangram 4.2`'s three-way `Mixed` shift to 3-gram and 5-gram source phrase overlap (`r = 0.9108`, single-predictor FE `t = 10.33` and `t = 7.77`). By contrast, unconditioned open zero-shot `Qwen` curvature (`0.7854` to `0.2670` AUROC) and `Qwen Binoculars` (`0.7803` to `0.2593` AUROC) fall below random chance even when all quotes are stripped (`NoQuote`, `t = -28.72`).
+4. **Exact-packet conditioning recovers discrimination on this benchmark, but a punctuation baseline nearly matches it and news transfer overshoots.** Conditioning unfloored `SC-Binoculars` on the full `k in {4, 5, 6}` input packet lifts AUROC from `0.2593` to `0.9707` on the `600` commercial pairs (`0.9785` across `749` three-domain pairs), catching `526 of 600` (`87.67%`, 95% CI `[83.8%, 91.8%]`) summaries at `30 of 600` (`5.00%`) five-fold out-of-fold citing-human false alarms, while a `5`-mark punctuation count reaches `0.9679` pooled (`0.9932` vs. `0.9723` on news). Under 3-domain leave-one-domain-out transfer, news human false alarms reach `10.00%` (`30/300`) on unfloored `SC-Binoculars` (`0.9707`) and `9.33%` (`28/300`) on the floored `0.9444` variant; wrong same-domain packets (`120` pairs) drop AUROC to `0.2376`, and superset legal mismatch drops AUROC to `0.4019`.
 
 ---
 
@@ -103,7 +109,7 @@ Raw `Multi-LexSum` court dockets contain third-party attorney and party contact 
   title         = {Source-Conditioned Detection of Grounded AI Summaries: A Packet-Matched Evaluation with Citing-Human Calibration},
   author        = {Khan, Mohammed Sameer},
   year          = {2026},
-  howpublished  = {Reverie Mode Technical Report RM-AI-DET-004},
+  howpublished  = {Reverie Mode Tier 1 Lab Note RM-AI-DET-004},
   url           = {https://reveriemode.org/research/ai-detection/004-hidden-context-ai-detection}
 }
 ```
