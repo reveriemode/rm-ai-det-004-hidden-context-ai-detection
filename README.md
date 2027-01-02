@@ -30,6 +30,8 @@
 
 AI text benchmarks usually test short passages written cold from a one-line prompt. This study tests two everyday hidden-context workflows across `5,806` scored rows (`600` paired commercial source clusters): logged server-side thinking settings whose traces stay hidden from the detector (`Arm Z`), and multi-document human source packets summarized into legal, news, and scientific prose (`Arm D` / `Arm S`). We evaluate exact-packet conditioning alongside strong punctuation baselines and citing-human calibration limits.
 
+**Short answer: showing the exact source files revives open detectors on this benchmark, with clear formatting and domain limits.** Without the source documents, the open detector `Binoculars` falls to `0.2593` ranking accuracy (`AUROC`, where `0.5` is guessing) on `600` legal and news summaries, and feeding it the exact source files (`SC-Binoculars`) lifts accuracy to `0.9707` (`526/600` caught at `30/600` human false alarms). However, simply counting five punctuation marks already reaches `0.9679` (`0.9932` vs. `0.9723` on news) because our AI prompt restricted brackets and dashes, cross-domain calibration produced `10.00%` human false alarms on news (above our `5%` target, or `9.33%` on a weaker `0.9444` floored variant), and wrong source files (`120` pairs) drop accuracy to `0.2376`. Paid detectors (`Pangram 4.2` and `Sapling`) missed `0 of 1,045` AI essays when hidden thinking settings were turned on across `60` prompts.
+
 > **New to AI text detection?** Read the plain-English overview and interactive course on [reveriemode.org/research/ai-detection/004-hidden-context-ai-detection](https://reveriemode.org/research/ai-detection/004-hidden-context-ai-detection).
 
 ---
